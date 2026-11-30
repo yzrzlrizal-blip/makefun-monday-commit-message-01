@@ -5,7 +5,7 @@ Writes one sentence, in the voice of a git commit message, explaining why
 production broke on Monday morning, to $MAKEFUN_OUTPUT_DIR/entry.txt
 (default /output/entry.txt).
 
-The line: Friday's deploy waited the whole weekend, then admitted the
+The line: Friday's deploy waited the whole weekend, then confessed the
 moment everyone was back that it never worked. A commit message an
 engineer could actually type on a Monday morning: the "fix:" prefix, the
 plain statement that production broke, and the reversal that the deploy
@@ -17,7 +17,7 @@ import sys
 
 ENTRY = (
     "fix: production broke Monday morning because Friday's deploy "
-    "waited until we were all back to admit it never worked"
+    "waited until we were all back to confess it never worked"
 )
 
 
